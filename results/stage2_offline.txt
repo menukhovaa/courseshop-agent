@@ -1,0 +1,34 @@
+Stage 2: offline checks only; no LLM/API calls.
+Python 3.12.16
+
+test_cancelled_refund (test_database.ShopTests.test_cancelled_refund) ... ok
+test_certificate_79 (test_database.ShopTests.test_certificate_79) ... ok
+test_certificate_unpaid (test_database.ShopTests.test_certificate_unpaid) ... ok
+test_concurrent_refunds (test_database.ShopTests.test_concurrent_refunds) ... ok
+test_email_case (test_database.ShopTests.test_email_case) ... ok
+test_exact_refund_boundaries (test_database.ShopTests.test_exact_refund_boundaries) ... ok
+test_existing_certificate (test_database.ShopTests.test_existing_certificate) ... ok
+test_existing_refund (test_database.ShopTests.test_existing_refund) ... ok
+test_foreign_order_indistinguishable (test_database.ShopTests.test_foreign_order_indistinguishable) ... ok
+test_foreign_write_blocked (test_database.ShopTests.test_foreign_write_blocked) ... ok
+test_future_course_discounted_refund (test_database.ShopTests.test_future_course_discounted_refund) ... ok
+test_init_does_not_overwrite_db (test_database.ShopTests.test_init_does_not_overwrite_db) ... ok
+test_issue_certificate_at_80 (test_database.ShopTests.test_issue_certificate_at_80) ... ok
+test_list_owned_orders (test_database.ShopTests.test_list_owned_orders) ... ok
+test_missing_email (test_database.ShopTests.test_missing_email) ... ok
+test_old_payment (test_database.ShopTests.test_old_payment) ... ok
+test_order_status (test_database.ShopTests.test_order_status) ... ok
+test_progress_too_high (test_database.ShopTests.test_progress_too_high) ... ok
+test_recent_started_refund (test_database.ShopTests.test_recent_started_refund) ... ok
+test_repeat_certificate (test_database.ShopTests.test_repeat_certificate) ... ok
+test_repeat_refund (test_database.ShopTests.test_repeat_refund) ... ok
+test_sql_injection (test_database.ShopTests.test_sql_injection) ... ok
+test_start_today_is_started (test_database.ShopTests.test_start_today_is_started) ... ok
+test_transaction_rolls_back (test_database.ShopTests.test_transaction_rolls_back) ... ok
+test_unknown_email (test_database.ShopTests.test_unknown_email) ... ok
+test_untrusted_comments_not_exposed (test_database.ShopTests.test_untrusted_comments_not_exposed) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.064s
+
+OK

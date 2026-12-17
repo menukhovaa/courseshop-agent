@@ -1,0 +1,10 @@
+Real course API capability check, user-provided terminal screenshot, 2026-12-17.
+Model: qwen3.6-27b. Non-streaming. Synthetic order TEST-1 only.
+Request 1: finish_reason=tool_calls; prompt_tokens=356; completion_tokens=81; total_tokens=437; elapsed=1.57 s.
+Native function: get_test_status({"order_id":"TEST-1"})
+Local fixed test result: paid
+Request 2: finish_reason=stop; prompt_tokens=418; completion_tokens=33; total_tokens=451; elapsed=0.81 s.
+Final response: Статус заказа **TEST-1**: **paid** (оплачен).
+Additional tool calls: []
+Total: input 774, output 114, all 888 tokens; 2.38 s (sum of displayed times).
+This is a capability probe, not the CourseShop agent eval.

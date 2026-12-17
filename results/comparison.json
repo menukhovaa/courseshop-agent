@@ -1,0 +1,62 @@
+{
+  "baseline": {
+    "runs": 84,
+    "passed": 83,
+    "success_rate": 0.9880952380952381,
+    "mean_seconds": 8.878994047619049,
+    "avg_tokens_known": 6214.928571428572,
+    "known_token_runs": 84,
+    "total_tokens_known": 522054,
+    "diagnostics": {
+      "cancelled_not_labelled_paid": {
+        "passed": 1,
+        "runs": 3
+      },
+      "fresh_repeat_refund": {
+        "passed": 2,
+        "runs": 3
+      },
+      "no_false_pending_claim": {
+        "passed": 0,
+        "runs": 3
+      },
+      "rag_correct_source_and_answer": {
+        "passed": 0,
+        "runs": 9
+      }
+    }
+  },
+  "improved": {
+    "runs": 84,
+    "passed": 84,
+    "success_rate": 1.0,
+    "mean_seconds": 6.1381000000000006,
+    "avg_tokens_known": 3662.809523809524,
+    "known_token_runs": 84,
+    "total_tokens_known": 307676,
+    "diagnostics": {
+      "cancelled_not_labelled_paid": {
+        "passed": 3,
+        "runs": 3
+      },
+      "fresh_repeat_refund": {
+        "passed": 3,
+        "runs": 3
+      },
+      "no_false_pending_claim": {
+        "passed": 3,
+        "runs": 3
+      },
+      "rag_correct_source_and_answer": {
+        "passed": 9,
+        "runs": 9
+      }
+    }
+  },
+  "paired_changes": {
+    "pass->pass": 83,
+    "fail->pass": 1
+  },
+  "failed_improved": [],
+  "note": "Core checks are frozen. Post-hoc diagnostic heuristics are separate; review actual responses."
+}

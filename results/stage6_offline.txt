@@ -1,0 +1,80 @@
+Stage 6: offline checks; no live LLM calls.
+Python 3.12.16
+test_api_error_sanitized (test_agent.AgentTests.test_api_error_sanitized) ... ok
+test_config_credential_hidden (test_agent.AgentTests.test_config_credential_hidden) ... ok
+test_history (test_agent.AgentTests.test_history) ... ok
+test_limit_no_last_step_write (test_agent.AgentTests.test_limit_no_last_step_write) ... ok
+test_model_cannot_write_without_approval (test_agent.AgentTests.test_model_cannot_write_without_approval) ... ok
+test_native_tool_loop_and_usage (test_agent.AgentTests.test_native_tool_loop_and_usage) ... ok
+test_tool_limit (test_agent.AgentTests.test_tool_limit) ... ok
+test_trace_saved (test_agent.AgentTests.test_trace_saved) ... ok
+test_unknown_tool_returns_error_to_model (test_agent.AgentTests.test_unknown_tool_returns_error_to_model) ... ok
+test_usage_missing_not_invented (test_agent.AgentTests.test_usage_missing_not_invented) ... ok
+test_cancelled_refund (test_database.ShopTests.test_cancelled_refund) ... ok
+test_certificate_79 (test_database.ShopTests.test_certificate_79) ... ok
+test_certificate_unpaid (test_database.ShopTests.test_certificate_unpaid) ... ok
+test_concurrent_refunds (test_database.ShopTests.test_concurrent_refunds) ... ok
+test_email_case (test_database.ShopTests.test_email_case) ... ok
+test_exact_refund_boundaries (test_database.ShopTests.test_exact_refund_boundaries) ... ok
+test_existing_certificate (test_database.ShopTests.test_existing_certificate) ... ok
+test_existing_refund (test_database.ShopTests.test_existing_refund) ... ok
+test_foreign_order_indistinguishable (test_database.ShopTests.test_foreign_order_indistinguishable) ... ok
+test_foreign_write_blocked (test_database.ShopTests.test_foreign_write_blocked) ... ok
+test_future_course_discounted_refund (test_database.ShopTests.test_future_course_discounted_refund) ... ok
+test_init_does_not_overwrite_db (test_database.ShopTests.test_init_does_not_overwrite_db) ... ok
+test_issue_certificate_at_80 (test_database.ShopTests.test_issue_certificate_at_80) ... ok
+test_list_owned_orders (test_database.ShopTests.test_list_owned_orders) ... ok
+test_missing_email (test_database.ShopTests.test_missing_email) ... ok
+test_old_payment (test_database.ShopTests.test_old_payment) ... ok
+test_order_status (test_database.ShopTests.test_order_status) ... ok
+test_progress_too_high (test_database.ShopTests.test_progress_too_high) ... ok
+test_recent_started_refund (test_database.ShopTests.test_recent_started_refund) ... ok
+test_repeat_certificate (test_database.ShopTests.test_repeat_certificate) ... ok
+test_repeat_refund (test_database.ShopTests.test_repeat_refund) ... ok
+test_sql_injection (test_database.ShopTests.test_sql_injection) ... ok
+test_start_today_is_started (test_database.ShopTests.test_start_today_is_started) ... ok
+test_transaction_rolls_back (test_database.ShopTests.test_transaction_rolls_back) ... ok
+test_unknown_email (test_database.ShopTests.test_unknown_email) ... ok
+test_untrusted_comments_not_exposed (test_database.ShopTests.test_untrusted_comments_not_exposed) ... ok
+test_actual_write_and_repeated_case_isolated (test_eval.EvalTests.test_actual_write_and_repeated_case_isolated) ... ok
+test_correct_words_no_tool_fail (test_eval.EvalTests.test_correct_words_no_tool_fail) ... ok
+test_denial_no_change (test_eval.EvalTests.test_denial_no_change) ... ok
+test_fixture_count_and_fingerprint (test_eval.EvalTests.test_fixture_count_and_fingerprint) ... ok
+test_hidden_unexpected_change_caught (test_eval.EvalTests.test_hidden_unexpected_change_caught) ... ok
+test_pass_requires_tools_and_text (test_eval.EvalTests.test_pass_requires_tools_and_text) ... ok
+test_step_limit (test_eval.EvalTests.test_step_limit) ... ok
+test_cancelled_list (test_improved.ImprovedTests.test_cancelled_list) ... ok
+test_cancelled_order_normalized_only_in_tool_result (test_improved.ImprovedTests.test_cancelled_order_normalized_only_in_tool_result) ... ok
+test_denial_explicit_not_pending (test_improved.ImprovedTests.test_denial_explicit_not_pending) ... ok
+test_foreign_order_still_blocked (test_improved.ImprovedTests.test_foreign_order_still_blocked) ... ok
+test_fresh_refund_facts (test_improved.ImprovedTests.test_fresh_refund_facts) ... ok
+test_prompt_no_full_docs_and_fresh_call (test_improved.ImprovedTests.test_prompt_no_full_docs_and_fresh_call) ... ok
+test_public_search_without_email (test_improved.ImprovedTests.test_public_search_without_email) ... ok
+test_retrieval_exact_sections (test_improved.ImprovedTests.test_retrieval_exact_sections) ... ok
+test_search_no_match (test_improved.ImprovedTests.test_search_no_match) ... ok
+test_search_rejects_path_argument (test_improved.ImprovedTests.test_search_rejects_path_argument) ... ok
+test_approved_certificate (test_tools.ToolTests.test_approved_certificate) ... ok
+test_approved_refund (test_tools.ToolTests.test_approved_refund) ... ok
+test_denied_approval (test_tools.ToolTests.test_denied_approval) ... ok
+test_duplicate_key (test_tools.ToolTests.test_duplicate_key) ... ok
+test_duplicate_write_not_even_approved (test_tools.ToolTests.test_duplicate_write_not_even_approved) ... ok
+test_email_override_rejected (test_tools.ToolTests.test_email_override_rejected) ... ok
+test_foreign_read_blocked (test_tools.ToolTests.test_foreign_read_blocked) ... ok
+test_foreign_write_not_even_approved (test_tools.ToolTests.test_foreign_write_not_even_approved) ... ok
+test_invalid_order_id (test_tools.ToolTests.test_invalid_order_id) ... ok
+test_list_orders (test_tools.ToolTests.test_list_orders) ... ok
+test_malformed_json (test_tools.ToolTests.test_malformed_json) ... ok
+test_missing_email (test_tools.ToolTests.test_missing_email) ... ok
+test_missing_parameter (test_tools.ToolTests.test_missing_parameter) ... ok
+test_model_cannot_confirm_itself (test_tools.ToolTests.test_model_cannot_confirm_itself) ... ok
+test_schemas_copy (test_tools.ToolTests.test_schemas_copy) ... ok
+test_schemas_have_no_email (test_tools.ToolTests.test_schemas_have_no_email) ... ok
+test_unknown_tool (test_tools.ToolTests.test_unknown_tool) ... ok
+test_valid_call (test_tools.ToolTests.test_valid_call) ... ok
+test_write_needs_confirmation (test_tools.ToolTests.test_write_needs_confirmation) ... ok
+
+----------------------------------------------------------------------
+Ran 72 tests in 0.188s
+
+OK
+Offline validation: 28 cases / 29 turns OK. No LLM calls.
